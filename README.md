@@ -49,7 +49,7 @@ Repositorio original del grupo: [Zokalyx/Balatro](https://github.com/Zokalyx/Bal
 
 ## Cómo ejecutarlo
 
-Descargá el `.jar` desde [releases](https://github.com/salvaPerezMendoza/Balatro-POO/releases/latest) y corrélo en Linux, Windows o Mac:
+El grupo publicó la aplicación empaquetada en la [release v1.0.0 del repositorio original](https://github.com/Zokalyx/Balatro/releases/tag/v1.0.0). Descargá el `.jar` y corrélo en Linux, Windows o Mac:
 
 ```bash
 java -jar balatro.jar
